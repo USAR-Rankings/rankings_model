@@ -1,0 +1,82 @@
+Stage,Division,Group/Bracket,Round,Match format,Team A,Team B,Winning team,Game 1 - Score team A,Game 1 - Score team B,Game 2 - Score team A,Game 2 - Score team B,Game 3 - Score team A,Game 3 - Score team B,Team A - Player 1,Team A - Player 2,Team B - Player 1,Team B - Player 2
+Group Stage,4.0 Contender+,Group A,1,Single game,Mowry/Allin,Net-flicks and Chill,Mowry/Allin,21,12,,,,,Micah Allin,Luke Mowry,Aidan Riley,Bennett Parker
+Group Stage,4.0 Contender+,Group A,1,Single game,Super SaiyIAN,Spicy Chicken,Spicy Chicken,15,21,,,,,Luis Orozco,Ian Austin,Evan Deragon,Nakul Mody
+Group Stage,4.0 Contender+,Group B,1,Single game,$10 straddle,Rhett/Jared,$10 straddle,21,7,,,,,fredric hinkle,Garrett Ashton,Rhett Howe,Jared Almon
+Group Stage,4.0 Contender+,Group B,1,Single game,Thick,Jesuit Runaways,Thick,21,18,,,,,Brandon Arledge,Tyler Fernandez,Alex Vilela,James Ledbetter IV
+Group Stage,4.0 Contender+,Group A,2,Single game,Mowry/Allin,Spicy Chicken,Mowry/Allin,21,13,,,,,Micah Allin,Luke Mowry,Evan Deragon,Nakul Mody
+Group Stage,4.0 Contender+,Group A,2,Single game,Super SaiyIAN,Net-flicks and Chill,Net-flicks and Chill,18,21,,,,,Luis Orozco,Ian Austin,Aidan Riley,Bennett Parker
+Group Stage,4.0 Contender+,Group B,2,Single game,$10 straddle,Jesuit Runaways,$10 straddle,21,14,,,,,fredric hinkle,Garrett Ashton,Alex Vilela,James Ledbetter IV
+Group Stage,4.0 Contender+,Group B,2,Single game,Natelee,Rhett/Jared,Natelee,21,16,,,,,Lee Forbes,Nathan Garcia,Rhett Howe,Jared Almon
+Group Stage,4.0 Contender+,Group A,3,Single game,Mowry/Allin,Super SaiyIAN,Mowry/Allin,21,14,,,,,Micah Allin,Luke Mowry,Luis Orozco,Ian Austin
+Group Stage,4.0 Contender+,Group A,3,Single game,Spicy Chicken,Net-flicks and Chill,Net-flicks and Chill,24,25,,,,,Evan Deragon,Nakul Mody,Aidan Riley,Bennett Parker
+Group Stage,4.0 Contender+,Group B,3,Single game,$10 straddle,Natelee,$10 straddle,21,10,,,,,fredric hinkle,Garrett Ashton,Lee Forbes,Nathan Garcia
+Group Stage,4.0 Contender+,Group B,3,Single game,Thick,Rhett/Jared,Thick,21,9,,,,,Brandon Arledge,Tyler Fernandez,Rhett Howe,Jared Almon
+Group Stage,4.0 Contender+,Group B,4,Single game,Thick,Natelee,Thick,21,17,,,,,Brandon Arledge,Tyler Fernandez,Lee Forbes,Nathan Garcia
+Group Stage,4.0 Contender+,Group B,4,Single game,Jesuit Runaways,Rhett/Jared,Jesuit Runaways,21,10,,,,,Alex Vilela,James Ledbetter IV,Rhett Howe,Jared Almon
+Group Stage,4.0 Contender+,Group B,5,Single game,$10 straddle,Thick,Thick,18,21,,,,,fredric hinkle,Garrett Ashton,Brandon Arledge,Tyler Fernandez
+Group Stage,4.0 Contender+,Group B,5,Single game,Natelee,Jesuit Runaways,Jesuit Runaways,17,21,,,,,Lee Forbes,Nathan Garcia,Alex Vilela,James Ledbetter IV
+Bracket Stage,4.0 Contender+,Bracket A,Round of 16,Best of 3,Natelee,Rhett/Jared,Natelee,1,0,1,0,,,Lee Forbes,Nathan Garcia,Rhett Howe,Jared Almon
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Mowry/Allin,Natelee,Mowry/Allin,21,10,21,10,,,Micah Allin,Luke Mowry,Lee Forbes,Nathan Garcia
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Thick,Super SaiyIAN,Thick,21,17,21,19,,,Brandon Arledge,Tyler Fernandez,Luis Orozco,Ian Austin
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,$10 straddle,Spicy Chicken,$10 straddle,21,11,21,16,,,fredric hinkle,Garrett Ashton,Evan Deragon,Nakul Mody
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Net-flicks and Chill,Jesuit Runaways,Jesuit Runaways,21,17,14,21,8,21,Aidan Riley,Bennett Parker,Alex Vilela,James Ledbetter IV
+Bracket Stage,4.0 Contender+,Bracket A,Semi-final,Best of 3,Mowry/Allin,Jesuit Runaways,Mowry/Allin,21,8,21,8,,,Micah Allin,Luke Mowry,Alex Vilela,James Ledbetter IV
+Bracket Stage,4.0 Contender+,Bracket A,Semi-final,Best of 3,Thick,$10 straddle,$10 straddle,21,19,20,22,11,21,Brandon Arledge,Tyler Fernandez,fredric hinkle,Garrett Ashton
+Bracket Stage,4.0 Contender+,Bracket A,P5: Semi-final,Best of 3,Net-flicks and Chill,Natelee,Natelee,21,16,14,21,9,15,Aidan Riley,Bennett Parker,Lee Forbes,Nathan Garcia
+Bracket Stage,4.0 Contender+,Bracket A,P5: Semi-final,Best of 3,Spicy Chicken,Super SaiyIAN,Super SaiyIAN,0,1,1,0,0,1,Evan Deragon,Nakul Mody,Luis Orozco,Ian Austin
+Bracket Stage,4.0 Contender+,Bracket A,Final,Best of 3,Mowry/Allin,$10 straddle,Mowry/Allin,21,18,21,17,,,Micah Allin,Luke Mowry,fredric hinkle,Garrett Ashton
+Bracket Stage,4.0 Contender+,Bracket A,P3: Final,Best of 3,Thick,Jesuit Runaways,Jesuit Runaways,21,14,19,21,19,21,Brandon Arledge,Tyler Fernandez,Alex Vilela,James Ledbetter IV
+Bracket Stage,4.0 Contender+,Bracket A,P5: Final,Best of 3,Natelee,Super SaiyIAN,Super SaiyIAN,19,21,21,13,19,21,Lee Forbes,Nathan Garcia,Luis Orozco,Ian Austin
+Bracket Stage,4.0 Contender+,Bracket A,P7: Final,Best of 3,Spicy Chicken,Net-flicks and Chill,,1,0,,,,,Evan Deragon,Nakul Mody,Aidan Riley,Bennett Parker
+Group Stage,3.0 Advanced/Intermediate,Group A,1,Single game,Jaspikers,Biryani Bros,Jaspikers,21,11,,,,,Jake Rasmussen,Preston Oliver,vish anapalli,Omar Younus
+Group Stage,3.0 Advanced/Intermediate,Group A,1,Single game,"No, this is Patrick",Carriedbyreed,"No, this is Patrick",21,13,,,,,Renner Veazey,Katherine Burnett,Charles Benedict Uy,Reed Hrivnatz
+Group Stage,3.0 Advanced/Intermediate,Group B,1,Single game,Houston City Boys,Huss and Huss,Houston City Boys,21,4,,,,,E.J. Reyes,Sam Green,Alex Coleman,Sarah Powell
+Group Stage,3.0 Advanced/Intermediate,Group B,1,Single game,REED IS OUR GARGOYLE PLEDGE,choccy milk,REED IS OUR GARGOYLE PLEDGE,21,17,,,,,Patrick Dinh,Elijah Hinkie,Vihas Veggalam,Ronen Verma
+Group Stage,3.0 Advanced/Intermediate,Group C,1,Single game,The fighting bears,Net Predators,The fighting bears,21,9,,,,,William Louis,Daniel Bounpaseuth,Anthony Trinh,Matthew Wong
+Group Stage,3.0 Advanced/Intermediate,Group C,1,Single game,Net Losses,jayryn,Net Losses,21,8,,,,,parker hall,Jackson Phillips,Jalynn Zweifel,Lauryn Ellis
+Group Stage,3.0 Advanced/Intermediate,Group A,2,Single game,Jaspikers,Carriedbyreed,Jaspikers,21,5,,,,,Jake Rasmussen,Preston Oliver,Charles Benedict Uy,Reed Hrivnatz
+Group Stage,3.0 Advanced/Intermediate,Group A,2,Single game,OT Fan Club,Biryani Bros,OT Fan Club,21,11,,,,,Isaiah Zhu,Nathan Tserng,vish anapalli,Omar Younus
+Group Stage,3.0 Advanced/Intermediate,Group B,2,Single game,Houston City Boys,choccy milk,Houston City Boys,21,19,,,,,E.J. Reyes,Sam Green,Vihas Veggalam,Ronen Verma
+Group Stage,3.0 Advanced/Intermediate,Group B,2,Single game,Will and Edgar,Huss and Huss,Huss and Huss,11,21,,,,,William Evans,Edgar Castro,Alex Coleman,Sarah Powell
+Group Stage,3.0 Advanced/Intermediate,Group C,2,Single game,The fighting bears,jayryn,The fighting bears,21,9,,,,,William Louis,Daniel Bounpaseuth,Jalynn Zweifel,Lauryn Ellis
+Group Stage,3.0 Advanced/Intermediate,Group C,2,Single game,38° parallel,Net Predators,Net Predators,19,21,,,,,Jaden Choi,Andrew Yi,Anthony Trinh,Matthew Wong
+Group Stage,3.0 Advanced/Intermediate,Group A,3,Single game,Jaspikers,OT Fan Club,Jaspikers,21,18,,,,,Jake Rasmussen,Preston Oliver,Isaiah Zhu,Nathan Tserng
+Group Stage,3.0 Advanced/Intermediate,Group A,3,Single game,"No, this is Patrick",Biryani Bros,"No, this is Patrick",21,11,,,,,Renner Veazey,Katherine Burnett,vish anapalli,Omar Younus
+Group Stage,3.0 Advanced/Intermediate,Group B,3,Single game,Houston City Boys,Will and Edgar,Houston City Boys,21,11,,,,,E.J. Reyes,Sam Green,William Evans,Edgar Castro
+Group Stage,3.0 Advanced/Intermediate,Group B,3,Single game,REED IS OUR GARGOYLE PLEDGE,Huss and Huss,REED IS OUR GARGOYLE PLEDGE,21,7,,,,,Patrick Dinh,Elijah Hinkie,Alex Coleman,Sarah Powell
+Group Stage,3.0 Advanced/Intermediate,Group C,3,Single game,The fighting bears,38° parallel,The fighting bears,21,7,,,,,William Louis,Daniel Bounpaseuth,Jaden Choi,Andrew Yi
+Group Stage,3.0 Advanced/Intermediate,Group C,3,Single game,Net Losses,Net Predators,Net Losses,21,8,,,,,parker hall,Jackson Phillips,Anthony Trinh,Matthew Wong
+Group Stage,3.0 Advanced/Intermediate,Group A,4,Single game,"No, this is Patrick",OT Fan Club,OT Fan Club,12,21,,,,,Renner Veazey,Katherine Burnett,Isaiah Zhu,Nathan Tserng
+Group Stage,3.0 Advanced/Intermediate,Group A,4,Single game,Carriedbyreed,Biryani Bros,Carriedbyreed,21,11,,,,,Charles Benedict Uy,Reed Hrivnatz,vish anapalli,Omar Younus
+Group Stage,3.0 Advanced/Intermediate,Group B,4,Single game,REED IS OUR GARGOYLE PLEDGE,Will and Edgar,REED IS OUR GARGOYLE PLEDGE,21,11,,,,,Patrick Dinh,Elijah Hinkie,William Evans,Edgar Castro
+Group Stage,3.0 Advanced/Intermediate,Group B,4,Single game,choccy milk,Huss and Huss,choccy milk,21,8,,,,,Vihas Veggalam,Ronen Verma,Alex Coleman,Sarah Powell
+Group Stage,3.0 Advanced/Intermediate,Group C,4,Single game,Net Losses,38° parallel,Net Losses,21,7,,,,,parker hall,Jackson Phillips,Jaden Choi,Andrew Yi
+Group Stage,3.0 Advanced/Intermediate,Group C,4,Single game,jayryn,Net Predators,Net Predators,15,21,,,,,Jalynn Zweifel,Lauryn Ellis,Anthony Trinh,Matthew Wong
+Group Stage,3.0 Advanced/Intermediate,Group A,5,Single game,Jaspikers,"No, this is Patrick",Jaspikers,21,15,,,,,Jake Rasmussen,Preston Oliver,Renner Veazey,Katherine Burnett
+Group Stage,3.0 Advanced/Intermediate,Group A,5,Single game,OT Fan Club,Carriedbyreed,OT Fan Club,21,7,,,,,Isaiah Zhu,Nathan Tserng,Charles Benedict Uy,Reed Hrivnatz
+Group Stage,3.0 Advanced/Intermediate,Group B,5,Single game,Houston City Boys,REED IS OUR GARGOYLE PLEDGE,REED IS OUR GARGOYLE PLEDGE,19,21,,,,,E.J. Reyes,Sam Green,Patrick Dinh,Elijah Hinkie
+Group Stage,3.0 Advanced/Intermediate,Group B,5,Single game,Will and Edgar,choccy milk,choccy milk,11,21,,,,,William Evans,Edgar Castro,Vihas Veggalam,Ronen Verma
+Group Stage,3.0 Advanced/Intermediate,Group C,5,Single game,The fighting bears,Net Losses,The fighting bears,21,12,,,,,William Louis,Daniel Bounpaseuth,parker hall,Jackson Phillips
+Group Stage,3.0 Advanced/Intermediate,Group C,5,Single game,38° parallel,jayryn,38° parallel,22,20,,,,,Jaden Choi,Andrew Yi,Jalynn Zweifel,Lauryn Ellis
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,Jaspikers,Biryani Bros,Jaspikers,21,11,21,11,,,Jake Rasmussen,Preston Oliver,vish anapalli,Omar Younus
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,REED IS OUR GARGOYLE PLEDGE,Will and Edgar,REED IS OUR GARGOYLE PLEDGE,21,11,21,11,,,Patrick Dinh,Elijah Hinkie,William Evans,Edgar Castro
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,Net Losses,jayryn,Net Losses,21,10,21,6,,,parker hall,Jackson Phillips,Jalynn Zweifel,Lauryn Ellis
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,OT Fan Club,Huss and Huss,OT Fan Club,21,4,21,5,,,Isaiah Zhu,Nathan Tserng,Alex Coleman,Sarah Powell
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,Houston City Boys,Carriedbyreed,Houston City Boys,21,11,21,9,,,E.J. Reyes,Sam Green,Charles Benedict Uy,Reed Hrivnatz
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,choccy milk,38° parallel,choccy milk,25,23,21,5,,,Vihas Veggalam,Ronen Verma,Jaden Choi,Andrew Yi
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,"No, this is Patrick",Net Predators,"No, this is Patrick",21,13,21,15,,,Renner Veazey,Katherine Burnett,Anthony Trinh,Matthew Wong
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,The fighting bears,"No, this is Patrick",The fighting bears,21,12,21,15,,,William Louis,Daniel Bounpaseuth,Renner Veazey,Katherine Burnett
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,Jaspikers,choccy milk,Jaspikers,21,15,21,17,,,Jake Rasmussen,Preston Oliver,Vihas Veggalam,Ronen Verma
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,REED IS OUR GARGOYLE PLEDGE,Houston City Boys,REED IS OUR GARGOYLE PLEDGE,21,15,16,21,21,18,Patrick Dinh,Elijah Hinkie,E.J. Reyes,Sam Green
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,Net Losses,OT Fan Club,Net Losses,21,14,21,15,,,parker hall,Jackson Phillips,Isaiah Zhu,Nathan Tserng
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P9: Quarter-final,Best of 3,38° parallel,Biryani Bros,38° parallel,21,0,21,0,,,Jaden Choi,Andrew Yi,vish anapalli,Omar Younus
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P9: Quarter-final,Best of 3,Carriedbyreed,Will and Edgar,Carriedbyreed,21,11,21,11,21,11,Charles Benedict Uy,Reed Hrivnatz,William Evans,Edgar Castro
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Semi-final,Best of 3,The fighting bears,Net Losses,Net Losses,21,23,21,16,16,21,William Louis,Daniel Bounpaseuth,parker hall,Jackson Phillips
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Semi-final,Best of 3,Jaspikers,REED IS OUR GARGOYLE PLEDGE,Jaspikers,21,12,21,10,,,Jake Rasmussen,Preston Oliver,Patrick Dinh,Elijah Hinkie
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P5: Semi-final,Best of 3,OT Fan Club,"No, this is Patrick",OT Fan Club,21,15,21,8,,,Isaiah Zhu,Nathan Tserng,Renner Veazey,Katherine Burnett
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P5: Semi-final,Best of 3,Houston City Boys,choccy milk,Houston City Boys,21,15,21,15,,,E.J. Reyes,Sam Green,Vihas Veggalam,Ronen Verma
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P9: Semi-final,Best of 3,38° parallel,Carriedbyreed,38° parallel,21,16,21,16,,,Jaden Choi,Andrew Yi,Charles Benedict Uy,Reed Hrivnatz
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Final,Best of 3,Net Losses,Jaspikers,Jaspikers,15,21,18,21,,,parker hall,Jackson Phillips,Jake Rasmussen,Preston Oliver
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P3: Final,Best of 3,REED IS OUR GARGOYLE PLEDGE,The fighting bears,REED IS OUR GARGOYLE PLEDGE,21,19,21,19,,,Patrick Dinh,Elijah Hinkie,William Louis,Daniel Bounpaseuth
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P5: Final,Best of 3,OT Fan Club,Houston City Boys,Houston City Boys,22,24,21,19,19,21,Isaiah Zhu,Nathan Tserng,E.J. Reyes,Sam Green
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P7: Final,Best of 3,choccy milk,"No, this is Patrick",choccy milk,11,21,21,15,21,13,Vihas Veggalam,Ronen Verma,Renner Veazey,Katherine Burnett

@@ -1,0 +1,53 @@
+Stage,Division,Group/Bracket,Round,Match format,Team A,Team B,Winning team,Game 1 - Score team A,Game 1 - Score team B,Game 2 - Score team A,Game 2 - Score team B,Game 3 - Score team A,Game 3 - Score team B,Team A - Player 1,Team A - Player 2,Team B - Player 1,Team B - Player 2
+Group Stage,4.0 Contender+,Group A,1,Single game,Flaccid,Tom & Jerry,Flaccid,21,8,,,,,Luke Mowry,Luis Orozco,Justin Li,Thomas Ku
+Group Stage,4.0 Contender+,Group A,1,Single game,Neandrewthal,Reverse! Reverse!,Neandrewthal,21,18,,,,,Andrew Christmas,Brandon Arledge,Caleb Allen,Felipe Martinez
+Group Stage,4.0 Contender+,Group B,1,Single game,Double Clutch…ish,Temporary Allies,Double Clutch…ish,21,12,,,,,Nakul Mody,fredric hinkle,Joshua Wilson,Lucas Bustos
+Group Stage,4.0 Contender+,Group B,1,Single game,Short Stacked,ha 🔦,Short Stacked,21,15,,,,,Alex Vilela,Tyler Fernandez,Matthew Xu,Lee Forbes
+Group Stage,4.0 Contender+,Group A,2,Single game,Flaccid,Reverse! Reverse!,Flaccid,21,13,,,,,Luke Mowry,Luis Orozco,Caleb Allen,Felipe Martinez
+Group Stage,4.0 Contender+,Group A,2,Single game,Neandrewthal,Tom & Jerry,Neandrewthal,21,12,,,,,Andrew Christmas,Brandon Arledge,Justin Li,Thomas Ku
+Group Stage,4.0 Contender+,Group B,2,Single game,Double Clutch…ish,ha 🔦,Double Clutch…ish,21,11,,,,,Nakul Mody,fredric hinkle,Matthew Xu,Lee Forbes
+Group Stage,4.0 Contender+,Group B,2,Single game,Short Stacked,Temporary Allies,Short Stacked,21,12,,,,,Alex Vilela,Tyler Fernandez,Joshua Wilson,Lucas Bustos
+Group Stage,4.0 Contender+,Group A,3,Single game,Flaccid,Neandrewthal,Neandrewthal,19,21,,,,,Luke Mowry,Luis Orozco,Andrew Christmas,Brandon Arledge
+Group Stage,4.0 Contender+,Group A,3,Single game,Reverse! Reverse!,Tom & Jerry,Reverse! Reverse!,21,11,,,,,Caleb Allen,Felipe Martinez,Justin Li,Thomas Ku
+Group Stage,4.0 Contender+,Group B,3,Single game,Double Clutch…ish,Short Stacked,Short Stacked,17,21,,,,,Nakul Mody,fredric hinkle,Alex Vilela,Tyler Fernandez
+Group Stage,4.0 Contender+,Group B,3,Single game,ha 🔦,Temporary Allies,ha 🔦,21,16,,,,,Matthew Xu,Lee Forbes,Joshua Wilson,Lucas Bustos
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Short Stacked,Tom & Jerry,Short Stacked,15,21,21,12,21,8,Alex Vilela,Tyler Fernandez,Justin Li,Thomas Ku
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Neandrewthal,Temporary Allies,Neandrewthal,21,15,21,7,,,Andrew Christmas,Brandon Arledge,Joshua Wilson,Lucas Bustos
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Flaccid,ha 🔦,Flaccid,21,15,21,15,,,Luke Mowry,Luis Orozco,Matthew Xu,Lee Forbes
+Bracket Stage,4.0 Contender+,Bracket A,Quarter-final,Best of 3,Double Clutch…ish,Reverse! Reverse!,Reverse! Reverse!,17,21,21,18,17,21,Nakul Mody,fredric hinkle,Caleb Allen,Felipe Martinez
+Bracket Stage,4.0 Contender+,Bracket A,Semi-final,Best of 3,Short Stacked,Reverse! Reverse!,Short Stacked,20,22,23,21,21,19,Alex Vilela,Tyler Fernandez,Caleb Allen,Felipe Martinez
+Bracket Stage,4.0 Contender+,Bracket A,Semi-final,Best of 3,Neandrewthal,Flaccid,Neandrewthal,21,18,16,21,21,15,Andrew Christmas,Brandon Arledge,Luke Mowry,Luis Orozco
+Bracket Stage,4.0 Contender+,Bracket A,Final,Best of 3,Short Stacked,Neandrewthal,Neandrewthal,18,21,21,18,15,21,Alex Vilela,Tyler Fernandez,Andrew Christmas,Brandon Arledge
+Group Stage,3.0 Advanced/Intermediate,Group A,1,Single game,Alex/Rhett,The Charlo’s,Alex/Rhett,21,10,,,,,Alex Lau,Rhett Howe,Charles Benedict Uy,Angelo Paolo Directo
+Group Stage,3.0 Advanced/Intermediate,Group A,1,Single game,Bread Party,VRtigo,VRtigo,24,25,,,,,Andrew Chang,Joshua Wan,Vihas Veggalam,Renner Veazey
+Group Stage,3.0 Advanced/Intermediate,Group B,1,Single game,B Team's B Team,Serve n Turf,B Team's B Team,21,5,,,,,nelson tsai,Isaiah Zhu,Reed Hrivnatz,Alfred Sarno
+Group Stage,3.0 Advanced/Intermediate,Group B,1,Single game,The Rutledge Ranchers,R^2,The Rutledge Ranchers,21,14,,,,,Thatcher Powell,Jordan Abreu,Robert Dabney,Ross Lochbaum
+Group Stage,3.0 Advanced/Intermediate,Group A,2,Single game,Alex/Rhett,VRtigo,VRtigo,14,21,,,,,Alex Lau,Rhett Howe,Vihas Veggalam,Renner Veazey
+Group Stage,3.0 Advanced/Intermediate,Group A,2,Single game,Tap on 2,The Charlo’s,Tap on 2,21,8,,,,,Evan Ng,Ethan Poon,Charles Benedict Uy,Angelo Paolo Directo
+Group Stage,3.0 Advanced/Intermediate,Group B,2,Single game,B Team's B Team,R^2,B Team's B Team,21,15,,,,,nelson tsai,Isaiah Zhu,Robert Dabney,Ross Lochbaum
+Group Stage,3.0 Advanced/Intermediate,Group B,2,Single game,Kerkland,Serve n Turf,Kerkland,21,12,,,,,Kevin Lee-Liu,Jason Tian,Reed Hrivnatz,Alfred Sarno
+Group Stage,3.0 Advanced/Intermediate,Group A,3,Single game,Alex/Rhett,Tap on 2,Alex/Rhett,21,17,,,,,Alex Lau,Rhett Howe,Evan Ng,Ethan Poon
+Group Stage,3.0 Advanced/Intermediate,Group A,3,Single game,Bread Party,The Charlo’s,Bread Party,21,15,,,,,Andrew Chang,Joshua Wan,Charles Benedict Uy,Angelo Paolo Directo
+Group Stage,3.0 Advanced/Intermediate,Group B,3,Single game,B Team's B Team,Kerkland,B Team's B Team,21,6,,,,,nelson tsai,Isaiah Zhu,Kevin Lee-Liu,Jason Tian
+Group Stage,3.0 Advanced/Intermediate,Group B,3,Single game,The Rutledge Ranchers,Serve n Turf,The Rutledge Ranchers,21,3,,,,,Thatcher Powell,Jordan Abreu,Reed Hrivnatz,Alfred Sarno
+Group Stage,3.0 Advanced/Intermediate,Group A,4,Single game,Bread Party,Tap on 2,Bread Party,21,15,,,,,Andrew Chang,Joshua Wan,Evan Ng,Ethan Poon
+Group Stage,3.0 Advanced/Intermediate,Group A,4,Single game,VRtigo,The Charlo’s,VRtigo,21,3,,,,,Vihas Veggalam,Renner Veazey,Charles Benedict Uy,Angelo Paolo Directo
+Group Stage,3.0 Advanced/Intermediate,Group B,4,Single game,The Rutledge Ranchers,Kerkland,The Rutledge Ranchers,21,8,,,,,Thatcher Powell,Jordan Abreu,Kevin Lee-Liu,Jason Tian
+Group Stage,3.0 Advanced/Intermediate,Group B,4,Single game,R^2,Serve n Turf,R^2,21,4,,,,,Robert Dabney,Ross Lochbaum,Reed Hrivnatz,Alfred Sarno
+Group Stage,3.0 Advanced/Intermediate,Group A,5,Single game,Alex/Rhett,Bread Party,Alex/Rhett,21,17,,,,,Alex Lau,Rhett Howe,Andrew Chang,Joshua Wan
+Group Stage,3.0 Advanced/Intermediate,Group A,5,Single game,Tap on 2,VRtigo,VRtigo,7,21,,,,,Evan Ng,Ethan Poon,Vihas Veggalam,Renner Veazey
+Group Stage,3.0 Advanced/Intermediate,Group B,5,Single game,B Team's B Team,The Rutledge Ranchers,The Rutledge Ranchers,6,21,,,,,nelson tsai,Isaiah Zhu,Thatcher Powell,Jordan Abreu
+Group Stage,3.0 Advanced/Intermediate,Group B,5,Single game,Kerkland,R^2,R^2,11,21,,,,,Kevin Lee-Liu,Jason Tian,Robert Dabney,Ross Lochbaum
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,Tap on 2,Serve n Turf,Tap on 2,21,7,21,10,,,Evan Ng,Ethan Poon,Reed Hrivnatz,Alfred Sarno
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Round of 16,Best of 3,Kerkland,The Charlo’s,The Charlo’s,14,21,22,20,12,15,Kevin Lee-Liu,Jason Tian,Charles Benedict Uy,Angelo Paolo Directo
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,The Rutledge Ranchers,The Charlo’s,The Rutledge Ranchers,21,6,21,6,,,Thatcher Powell,Jordan Abreu,Charles Benedict Uy,Angelo Paolo Directo
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,VRtigo,Tap on 2,VRtigo,30,28,21,17,,,Vihas Veggalam,Renner Veazey,Evan Ng,Ethan Poon
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,B Team's B Team,Bread Party,Bread Party,20,22,17,21,,,nelson tsai,Isaiah Zhu,Andrew Chang,Joshua Wan
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Quarter-final,Best of 3,Alex/Rhett,R^2,R^2,17,21,18,21,,,Alex Lau,Rhett Howe,Robert Dabney,Ross Lochbaum
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Semi-final,Best of 3,The Rutledge Ranchers,R^2,The Rutledge Ranchers,21,15,21,13,,,Thatcher Powell,Jordan Abreu,Robert Dabney,Ross Lochbaum
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Semi-final,Best of 3,VRtigo,Bread Party,Bread Party,13,21,21,19,17,21,Vihas Veggalam,Renner Veazey,Andrew Chang,Joshua Wan
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P5: Semi-final,Best of 3,Alex/Rhett,The Charlo’s,The Charlo’s,19,21,16,21,,,Alex Lau,Rhett Howe,Charles Benedict Uy,Angelo Paolo Directo
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P5: Semi-final,Best of 3,B Team's B Team,Tap on 2,B Team's B Team,21,19,21,19,,,nelson tsai,Isaiah Zhu,Evan Ng,Ethan Poon
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,Final,Best of 3,The Rutledge Ranchers,Bread Party,The Rutledge Ranchers,21,16,15,21,21,18,Thatcher Powell,Jordan Abreu,Andrew Chang,Joshua Wan
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P3: Final,Best of 3,VRtigo,R^2,R^2,20,22,11,21,,,Vihas Veggalam,Renner Veazey,Robert Dabney,Ross Lochbaum
+Bracket Stage,3.0 Advanced/Intermediate,Bracket A,P5: Final,Best of 3,The Charlo’s,B Team's B Team,B Team's B Team,13,21,11,21,,,Charles Benedict Uy,Angelo Paolo Directo,nelson tsai,Isaiah Zhu
